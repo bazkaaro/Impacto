@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impacto Desentupidora | Atendimento 24h</title>
+    <meta name="description" content="Desentupimento de pia, ralo, vaso sanitário, caixa de gordura e esgoto. Atendimento rápido 24 horas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="topo">
+        <a href="#topo" class="logo">IMPACTO <span>DESENTUPIDORA</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="menu">
+            <a href="#servicos">Serviços</a>
+            <a href="#como-funciona" class="btn-modal" data-modal="modalComoFunciona">Como funciona</a>
+            <a href="#sobre" class="btn-modal" data-modal="modalSobre">Sobre nós</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Resolvemos o problema.<br> <span class="laranja">Sem sujeira.</span></h1>
+            <p>Desentupimento de alta performance para residências e empresas. Atendimento rápido, tecnologia moderna e zero dor de cabeça.</p>
+        </div>
+        <div class="stats">
+            <div class="typewriter-container">
+                <strong id="typewriter-text" class="laranja"></strong><span class="cursor">|</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Painel de serviços -->
+    <section id="servicos" class="servicos">
+        <h2>Escolha o seu problema</h2>
+        <p class="sub">Selecione o serviço e veja como resolvemos.</p>
+
+        <div class="dashboard">
+            <div class="dash-lista" id="dashLista" role="tablist" aria-label="Serviços"></div>
+
+            <article class="dash-painel" id="dashPainel" aria-live="polite">
+                <div class="painel-topo">
+                    <span class="painel-icone" id="pIcone"></span>
+                    <div>
+                        <h3 id="pTitulo"></h3>
+                        <p id="pDescricao"></p>
+                    </div>
+                </div>
+
+                <div class="painel-grade">
+                    <div>
+                        <h4>Sinais do problema</h4>
+                        <ul id="pSinais"></ul>
+                    </div>
+                    <div>
+                        <h4>Como resolvemos</h4>
+                        <ul id="pMetodo"></ul>
+                    </div>
+                </div>
+
+                <div class="painel-rodape">
+                    <a href="#" class="btn-principal" id="pBotao">Pedir este serviço</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Seção de Tecnologia -->
+    <section id="tecnologia" class="tecnologia">
+        <h2>Nossa Tecnologia</h2>
+        <p class="sub">Equipamentos modernos que desentopem sem quebrar seu piso.</p>
+        <div class="tec-grade">
+            <div class="tec-card">
+                <h3>Jato de pressão</h3>
+                <p>Utilizado para remover gordura acumulada e sujeira pesada nas tubulações com alta eficiência.</p>
+            </div>
+            <div class="tec-card">
+                <h3>Mola desobstruidora</h3>
+                <p>Ideal para remover obstruções sólidas e resistentes, como cabelos e objetos, sem danificar a rede.</p>
+            </div>
+        </div>
+        <!-- Único botão de WhatsApp da página -->
+        <div class="cta-central">
+            <a href="#" class="btn-principal" id="btnWhatsApp">Chamar no WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Galeria de Fotos -->
+    <section id="galeria" class="galeria">
+        <h2>Nosso Trabalho</h2>
+        <p class="sub">Veja alguns dos nossos atendimentos.</p>
+        <div class="galeria-grade">
+            <!-- COLOQUE SUAS FOTOS AQUI -->
+            <img class="fade-in" src="assets/desentupidora1.jpg" alt="Serviço 1">
+            <img class="fade-in" src="assets/desentupidora2.jpg" alt="Serviço 2">
+            <img class="fade-in" src="assets/desentupidora3.jpg" alt="Serviço 3">
+            <!-- FIM DAS FOTOS -->
+        </div>
+    </section>
+
+    <footer id="contato">
+        <p>&copy; <span id="ano">2026</span> Impacto Desentupidora. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Modais (Pop-ups) -->
+    <div class="modal-overlay" id="modalComoFunciona">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar">&times;</button>
+            <h2>Como funciona</h2>
+            <div class="passos-grade">
+                <div class="passo">
+                    <b>1</b>
+                    <h3>Você chama</h3>
+                    <p>Mande uma mensagem no WhatsApp contando o que está acontecendo.</p>
+                </div>
+                <div class="passo">
+                    <b>2</b>
+                    <h3>Avaliamos</h3>
+                    <p>O técnico indica a causa provável e passa o valor antes de ir.</p>
+                </div>
+                <div class="passo">
+                    <b>3</b>
+                    <h3>Resolvemos</h3>
+                    <p>Chegamos com o equipamento certo e deixamos tudo limpo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalSobre">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar">&times;</button>
+            <h2>Sobre nós</h2>
+            <p style="color: #ccc; margin-top: 20px; line-height: 1.8;">A Impacto Desentupidora atende casas, condomínios e empresas com equipamentos modernos que desentopem sem quebrar piso ou parede. Falou com a gente, o técnico já te orienta pelo WhatsApp.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
