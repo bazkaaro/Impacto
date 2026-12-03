@@ -128,11 +128,18 @@ section h2 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; font-weight
 
 /* ===== Galeria de Fotos ===== */
 .galeria-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; max-width: 1200px; margin: 0 auto; }
-.galeria-grade img { 
+.galeria-grade img {
     width: 100%; height: 280px; object-fit: cover; border-radius: 16px; 
     transition: transform .4s ease, box-shadow .4s ease; border: 1px solid var(--borda);
 }
-.galeria-grade img:hover { transform: scale(1.03) translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.4); z-index: 2; position: relative; }
+.galeria-grade img:hover,
+.galeria-video:hover { transform: scale(1.03) translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.4); z-index: 2; position: relative; }
+.galeria-video {
+    display: block; width: 100%; max-width: 800px; aspect-ratio: 16 / 9;
+    height: auto; object-fit: contain; background: #000; border: 1px solid var(--borda);
+    border-radius: 16px; margin: 30px auto 0;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
 
 /* ===== Modais (Pop-ups) ===== */
 .modal-overlay {
